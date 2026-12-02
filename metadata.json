@@ -1,0 +1,6 @@
+{
+  "name": "المعطن",
+  "description": "تطبيق مذكرات وملاحظات يعمل أوفلاين بنمط المحادثات مع نصوص طويلة منسقة، وسائط متعددة، تشفير ونسخ احتياطي.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
